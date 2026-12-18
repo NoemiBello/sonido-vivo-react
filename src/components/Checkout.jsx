@@ -117,7 +117,7 @@ function Checkout({ carrito, setCarrito }) {
                                     maxLength={80}
                                     pattern="[A-Za-zÁÉÍÓÚÜÑáéíóúüñ ]+"
                                     title="Ingresa tu nombre usando solo letras y espacios."
-                                    required
+                                    required 
                                 />
                             </div>
 
